@@ -1,0 +1,110 @@
+.header{
+    padding: 22px 0;
+
+    .navbar{
+        display: flex;
+        height: 80px;
+        gap: 24px;
+        padding: 22px 12px;
+        &-collection{
+            display: flex;
+            align-items: center;
+            font-size: 16px;
+            font-weight: 400;
+            text-transform: uppercase;
+            color: rgba(106, 106, 106, 1);
+            gap: 38px;
+            white-space: nowrap;
+        }
+
+        &-logo{
+            width: 163px;
+            height: auto;
+        }
+
+        .btns{
+            display: flex;
+            gap: 19px;
+            button{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 16px 37px;
+                border-radius: 61px;
+                background-color: rgba(0, 197, 222, 1);
+                font-size: 16px;
+                white-space: nowrap;
+                text-transform: uppercase;
+                color: white;
+                cursor: pointer;
+                transition: .3s;
+                &:hover{
+                    background-color: white;
+                    border: 1px solid rgba(0, 197, 222, 1);
+                    color: rgba(0, 197, 222, 1);
+                }
+            }
+            .select{
+                background-color: white;
+                width: 71px;
+                height: 35px;
+                margin-top: 10px;
+                text-align: center;
+                border-radius: 13px;
+                border: 1px solid rgba(106, 106, 106, 0.4);
+                font-size: 15px;
+                color: rgba(106, 106, 106, 1);
+                outline: none;
+                cursor: pointer;
+                transition: .3s;
+
+                appearance: none; 
+                -webkit-appearance: none;
+                -moz-appearance: none;
+                &:hover {
+                    border-color: rgba(0, 197, 222, 1);
+                }
+            }
+        }
+    }
+}
+
+
+@media (max-width: 1100px) {
+  .header {
+    .navbar {
+      justify-content: space-between;   
+      &-collection {
+        a{
+
+            display: none;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 990px) {
+  .header {
+    .navbar {
+      padding: 22px 12px;
+    }
+  }
+}
+
+@media (max-width: 700px) {
+  .header {
+    .navbar {
+      .btns {
+        button{
+            width: 100%;
+            display: none;
+        }
+        .select {
+            display: none;
+
+        }
+      }
+    }
+  }
+}
